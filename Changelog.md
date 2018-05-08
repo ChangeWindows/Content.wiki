@@ -1,3 +1,18 @@
+# ChangeWindows 4.10.5
+ChangeWindows 4.10.5 is a hot fix release to restore Team in the timeline.
+
+## And further
+- The ellipses menu has been reorganized and updated to include a link to ChangeWindows Preview
+
+## Fixed issues
+- Fixes an issue that caused Team to be filtered from the timeline
+
+# ChangeWindows 4.10.4
+ChangeWindows 4.10.4 is designed to make ChangeWindows 4.10 compatible with the ChangeWindows 4.11 database and data. Or in other words, ignore any platform that has an ID above 6.
+
+## Data
+- Support the ChangeWindows 4.11 database on version 4.10
+
 # ChangeWindows 4.10.3
 ChangeWindows 4.10.3 is a minor update which fixes 2 bugs.
 
