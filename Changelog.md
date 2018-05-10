@@ -1,3 +1,9 @@
+# ChangeWindows 4.10.6
+This update is mainly to support ChangeWindows 3.x-URLs.
+
+## And further
+- Restore support for changewindows.org/platform/{platform} urls
+
 # ChangeWindows 4.10.5
 ChangeWindows 4.10.5 is a hot fix release to restore Team in the timeline.
 
